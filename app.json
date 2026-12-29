@@ -23,9 +23,11 @@
       "output": "server",
       "favicon": "./assets/images/favicon.png"
     },
-    "plugins": [],
-      
-      
+    "plugins": [
+      "expo-splash-screen",
+      "expo-image",
+      "expo-web-browser"
+    ],
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true
